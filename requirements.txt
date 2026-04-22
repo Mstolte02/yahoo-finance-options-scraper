@@ -1,0 +1,18 @@
+# Data fetching
+yfinance
+
+# Data processing
+pandas
+numpy
+
+# Machine learning / statistics
+scikit-learn
+
+# Excel export
+xlsxwriter
+
+# Visualization
+matplotlib
+
+# Notebook utilities (optional)
+ipykernel
